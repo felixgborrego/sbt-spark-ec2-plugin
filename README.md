@@ -1,3 +1,5 @@
+
+
 [![Build Status](https://travis-ci.org/felixgborrego/lib-spark-manager.svg?branch=master)](https://travis-ci.org/felixgborrego/lib-spark-manager)
 
 ## Description
@@ -16,7 +18,7 @@ WARNING: This lib is in an early stage. Do not use this with any expectation of 
 * **sparkStart** Create a new EMR cluster or return the info of an existing cluster if there is already a cluster with the same cluster name.
 * **sparkStop** Stop the EMR cluster waiting until there is no more job running
 * **sparkShutdown** Shutdown the cluster immediately
-* **sparkSubmitJob** This will assembly a jar with the job and submit the job to EMR, adding a new step in the EMR cluster. It'll create a new cluster if if doesn't exist yet.
+* **sparkSubmitJob** This will assembly a jar with the job and submit the job to EMR, adding a new step in the EMR cluster. It'll create a new cluster if it doesn't exist yet.
 * **sparkInfo** Show info about the cluster and the last jobs (step)
 * **sparkLogs** Show the last related logs in the cluster (EMR step logs, Spark job output, master output, workers output,...)
 
